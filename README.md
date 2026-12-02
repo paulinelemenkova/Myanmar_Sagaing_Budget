@@ -28,7 +28,3 @@ Requires Python ≥ 3.10 (NumPy, SciPy), GMT ≥ 6.4 and network access to the F
 ## Provenance
 
 USGS ComCat · ISC Bulletin · GEM Global Active Faults · SRTM15+ · published rupture extents.
-
-## Citation
-
-Lemenkova, P. *Seismic Moment Budget and Segment Release History of the Sagaing Fault, Myanmar.* Manuscript submitted to *Tectonics* (AGU).
