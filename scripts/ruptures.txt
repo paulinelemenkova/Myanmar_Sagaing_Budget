@@ -1,0 +1,14 @@
+# year  lat_south  lat_north  Mw   certain(1)/uncertain(0)  label  source
+1839.22 19.75 21.90 nan 0 1839 Wang_et_al_2014(Meiktila_segment,intensity-based)
+1930.34 16.60 17.50 7.2 1 1930 Wang_et_al_2014(Bago_segment)
+1930.92 18.00 19.10 7.3 1 1930 Wang_et_al_2014(Pyu_segment)
+1931.07 24.90 25.80 7.6 0 1931 Wang_et_al_2014(Kamaing_segment_favoured,~100km)
+1946.70 23.70 24.25 7.3 1 1946 Wang_et_al_2014(In_Daw_segment,foreshock)
+1946.70 22.40 23.50 7.7 1 1946 Wang_et_al_2014(Sagaing_segment,northern_two-thirds)
+1956.54 21.85 22.40 7.1 1 1956 Wang_et_al_2014(Sagaing_segment,southern_third)
+1991.01 23.50 23.95 6.9 0 1991 Wang_et_al_2014(Tawma_segment,likely)
+2012.86 22.55 23.00 6.8 1 2012 Wang_et_al_2014(Thabeikkyin,Sagaing_segment)
+2025.24 18.40 22.55 7.7 1 2025 Li_et_al_2025(surface_slip_18.4N_to_~22.55N)
+# point events without assigned rupture extent
+1929.60 18.94 18.94 7.0 0 1929 Wang_et_al_2014(Swa,near_Taungoo)
+2003.72 19.95 19.95 6.6 0 2003 Wang_et_al_2014(Taungdwingyi,no_segment)

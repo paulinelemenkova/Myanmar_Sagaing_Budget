@@ -1,0 +1,9 @@
+# lat_south lat_north name  (Wang et al., 2014)
+16.60 18.00 Bago
+18.00 19.10 Pyu
+19.10 19.75 Nay Pyi Taw
+19.75 21.90 Meiktila
+21.90 23.50 Sagaing
+23.50 24.25 Tawma-In Daw
+24.25 24.80 Mawlu
+24.80 26.80 Northern splays
